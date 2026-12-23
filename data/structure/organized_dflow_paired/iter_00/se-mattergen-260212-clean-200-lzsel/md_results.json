@@ -1,0 +1,4128 @@
+{
+  "schema_version": 1,
+  "iteration": "iter_00",
+  "workflow": "se-mattergen-260212-clean-200-lzsel",
+  "internal_iteration": 0,
+  "pairing_basis": [
+    "MD distributor structure_NNNNNN"
+  ],
+  "n_input_structures": 118,
+  "n_missing_md": 0,
+  "results": [
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000000",
+      "structure_frame": 0,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Cl": [
+            4.3152491903075174e-05,
+            1.1988490623001088e-05
+          ],
+          "Li": [
+            3.4894596377766624e-05,
+            1.5048096518416436e-05
+          ],
+          "Ti": [
+            5.1314557625698455e-05,
+            1.4239733920642201e-05
+          ]
+        },
+        "sigma": {
+          "Cl": 2.7466008330011164e-19,
+          "Li": 7.403321202838935e-20,
+          "Ti": 5.443509768273017e-20
+        },
+        "total_sigma": 4.0312839301123113e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000000"
+      },
+      "structure_sha256": "61e0f4618a902ed22b563b9c4d92f65eec6839c228061c6c8abf24b7da39065f",
+      "md_sha256": "735be9414d59e6d4f2579c1f19b98fcbfb5fc921dff27373822ee74cec482e7f"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000001",
+      "structure_frame": 1,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            1.52141453601482e-06,
+            2.4476722873912136e-07
+          ],
+          "S": [
+            1.9035880616842837e-07,
+            2.126382826454311e-07
+          ]
+        },
+        "sigma": {
+          "Li": 2.3239670365681474e-20,
+          "S": 1.615410382113795e-21
+        },
+        "total_sigma": 2.4855080747795268e-20
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000001"
+      },
+      "structure_sha256": "8bfc7d6163318c9a4030170a43c7baf15b4d7b678f27ec1451af8e5abd4da864",
+      "md_sha256": "0a0da53395b7544c3bb3f7ecbca5252e539e53daa51e6fe4b567faceefa19af0"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000002",
+      "structure_frame": 2,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Cl": [
+            7.161516325573449e-05,
+            1.6991654808264503e-05
+          ],
+          "Li": [
+            3.812210985358199e-05,
+            8.485332690461866e-06
+          ],
+          "Se": [
+            6.357739446561461e-05,
+            2.066697349362425e-05
+          ]
+        },
+        "sigma": {
+          "Cl": 4.0520604942205986e-19,
+          "Li": 7.189962212444731e-20,
+          "Se": 5.995458613507332e-20
+        },
+        "total_sigma": 5.370602576815805e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000002"
+      },
+      "structure_sha256": "1716e2dd713f3894efc0e1922c9e3bfab9bfb2e40f9f90fad1a08c257d516f3e",
+      "md_sha256": "c4c73ebb440115f5d09a7bf74632693da8d646b11a3d71bcf859c48a16505cc3"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000003",
+      "structure_frame": 3,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Cl": [
+            2.4441888017978387e-05,
+            4.459095998734608e-06
+          ],
+          "Li": [
+            6.357269200725332e-05,
+            6.536967513313797e-06
+          ]
+        },
+        "sigma": {
+          "Cl": 2.0429562732795888e-19,
+          "Li": 5.313674207571774e-19
+        },
+        "total_sigma": 7.356630480851363e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000003"
+      },
+      "structure_sha256": "1ed0679a46e6e85a60debe9df79461ce36980d6031caa82bc5df62e399044634",
+      "md_sha256": "e18a53541216bab929f394f5c1923440f2aa20e7c63101c1c738e06d59507701"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000004",
+      "structure_frame": 4,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Cl": [
+            1.4600902958761763e-05,
+            1.083214476583738e-05
+          ],
+          "Li": [
+            4.2713906043973276e-05,
+            8.639845818439683e-06
+          ]
+        },
+        "sigma": {
+          "Cl": 1.3171221424867486e-19,
+          "Li": 3.853147411602746e-19
+        },
+        "total_sigma": 5.170269554089494e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000004"
+      },
+      "structure_sha256": "8398926bf67042d00a92004980b1aab8af93c159c9268f108ddbd9fee7318930",
+      "md_sha256": "b3630a274c758dab01339671ae49f9c2375f055005185097c2fb3947a07e6689"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000005",
+      "structure_frame": 5,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            4.2257021128054084e-07,
+            4.887041845174577e-08
+          ],
+          "P": [
+            -2.259394904351974e-09,
+            3.227547070433503e-09
+          ],
+          "S": [
+            5.1546048468031135e-09,
+            4.822400310439192e-09
+          ]
+        },
+        "sigma": {
+          "Li": 8.059573572736766e-21,
+          "P": -6.156123028410598e-24,
+          "S": 2.80892742907755e-23
+        },
+        "total_sigma": 8.081506723999131e-21
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000005"
+      },
+      "structure_sha256": "fffcc86952797322030d7a8b68f526ee08fceae889a5cd78b01eb15580f1769c",
+      "md_sha256": "13c0e36ffdf100f9966f61a986a2fa9cbe37b7a2fc55b66f470ecc3d931c4011"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000006",
+      "structure_frame": 6,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "B": [
+            5.76281691743614e-07,
+            2.573541810812863e-07
+          ],
+          "Li": [
+            2.1345744110847585e-05,
+            1.58799222383965e-06
+          ],
+          "S": [
+            1.688219383519026e-06,
+            6.423723847255665e-08
+          ]
+        },
+        "sigma": {
+          "B": 1.2505572091289394e-21,
+          "Li": 2.3160612738950386e-19,
+          "S": 1.4654048191350175e-20
+        },
+        "total_sigma": 2.4751073278998297e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000006"
+      },
+      "structure_sha256": "f3ade619da28502cd8af6a6a2b28f6983b93a95873bddb0280fd8e56673b89c7",
+      "md_sha256": "bf274c3a980621c51f8b6427023db52006bb652cb5ea9a7d79c009bee79bf8b1"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000007",
+      "structure_frame": 7,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            -2.2132119559580246e-09,
+            1.1205395232221372e-09
+          ],
+          "S": [
+            -9.88631231046965e-10,
+            1.4404514158340656e-09
+          ],
+          "Se": [
+            5.836512083393178e-10,
+            1.6466211716601214e-09
+          ]
+        },
+        "sigma": {
+          "Li": -3.3453334469229486e-23,
+          "S": -1.86793063074612e-24,
+          "Se": 3.3082708764150086e-24
+        },
+        "total_sigma": -3.20129942235606e-23
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000007"
+      },
+      "structure_sha256": "313ee41a9af20a59d0aa24471cf9d2ffc92a504bbff97b0b8dabb19a0f909a12",
+      "md_sha256": "e5a8e50bac938136a33d990ca1a4112e980e3c0bb4de4de7bba7ab5abf791be9"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000008",
+      "structure_frame": 8,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            1.561423072717239e-05,
+            4.198403473148296e-06
+          ],
+          "S": [
+            4.268719125006043e-09,
+            1.7915640535942238e-08
+          ],
+          "Ti": [
+            7.990331599840168e-09,
+            1.5393113162489977e-08
+          ]
+        },
+        "sigma": {
+          "Li": 1.2090838481553626e-19,
+          "S": 3.3054714231774115e-23,
+          "Ti": 1.546823062816632e-23
+        },
+        "total_sigma": 1.209569077603962e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000008"
+      },
+      "structure_sha256": "62c5e19ae87b92191c1115b24a27140906ef57c43160356e5773e2a91bdb84f3",
+      "md_sha256": "d460514d5ecfaf148f27ffc630bb85deff83535aca84d097d9face92aac3e8c3"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000009",
+      "structure_frame": 9,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            5.417357461960685e-06,
+            3.044514186500248e-06
+          ],
+          "S": [
+            9.439961028578383e-10,
+            7.2206483109532454e-09
+          ],
+          "Zr": [
+            -1.6180390090744575e-10,
+            7.98875317767503e-09
+          ]
+        },
+        "sigma": {
+          "Li": 2.2341473418479934e-20,
+          "S": 1.0381575143594788e-23,
+          "Zr": -6.672879861654393e-25
+        },
+        "total_sigma": 2.2351187705637363e-20
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000009"
+      },
+      "structure_sha256": "26b8fccc47c6d9ca052d64438b25339207c8539eddd8b5931d183cf5a6ba8ebc",
+      "md_sha256": "28435cc43491367a9e6f466d479239ff4e9e0c87d683969cec762d41d04ef3a2"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000010",
+      "structure_frame": 10,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Cl": [
+            9.21988967856757e-09,
+            1.1818967605542866e-08
+          ],
+          "Li": [
+            1.3299863751841478e-08,
+            7.079614588135652e-09
+          ]
+        },
+        "sigma": {
+          "Cl": 9.89308981832078e-23,
+          "Li": 1.4270967577221452e-22
+        },
+        "total_sigma": 2.416405739554223e-22
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000010"
+      },
+      "structure_sha256": "50e49cb4feefa91c8ebf9eda2bb64ddbd5840a7abd0d9d9197302a110e1ab6a8",
+      "md_sha256": "9f9b375a64d2b8c1a5c8a8d54a07923d8293d3b0f225ecf324522137c51e19a9"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000011",
+      "structure_frame": 11,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "F": [
+            6.002768554826534e-08,
+            6.435129978692843e-08
+          ],
+          "Li": [
+            2.9769632486804045e-07,
+            3.607148720433607e-08
+          ],
+          "O": [
+            6.464588775181469e-08,
+            2.239078532357395e-08
+          ]
+        },
+        "sigma": {
+          "F": 6.998406838694093e-22,
+          "Li": 6.94146368223853e-21,
+          "O": 3.7684130147911765e-22
+        },
+        "total_sigma": 8.018145667587057e-21
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000011"
+      },
+      "structure_sha256": "4dee90b261c26c5f68f84eb7b6456a6395cbe4ddd279d71e1ba9a23effd185eb",
+      "md_sha256": "be3ad2356f893dd2be2658662838a4f70e9babc05de39fc0047beb2b0b39798b"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000012",
+      "structure_frame": 12,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Cl": [
+            0.00014954571688919393,
+            6.020850946743394e-05
+          ],
+          "Li": [
+            8.601957255181956e-05,
+            3.16213082022061e-05
+          ],
+          "S": [
+            0.0002874312622425184,
+            0.0001230397332309782
+          ],
+          "Zr": [
+            0.00013481665221868252,
+            5.452948671148358e-05
+          ]
+        },
+        "sigma": {
+          "Cl": 6.9594411805972e-19,
+          "Li": 2.668740895236608e-20,
+          "S": 8.917500300922627e-20,
+          "Zr": 1.2547983062278496e-19
+        },
+        "total_sigma": 9.372863606440973e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000012"
+      },
+      "structure_sha256": "8166b89c36fcc9596cad408d2e263a6f72fcab0685d5e88e69bdaa6441b7c5d1",
+      "md_sha256": "5e9b08df08322946e599a841b4414a97d1c5bc8fc7904a2812aa8b195400c946"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000013",
+      "structure_frame": 13,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            2.478888963264745e-05,
+            4.409899263829052e-06
+          ],
+          "S": [
+            2.0990911465868573e-06,
+            2.7504705284569725e-07
+          ],
+          "Si": [
+            5.205744135359043e-07,
+            2.194338812339229e-07
+          ]
+        },
+        "sigma": {
+          "Li": 1.92571409531944e-19,
+          "S": 2.038337269360199e-20,
+          "Si": 1.0110149150130344e-21
+        },
+        "total_sigma": 2.1396579714055903e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000013"
+      },
+      "structure_sha256": "2b598ae6ef26d0dbf6af57dc7a89c957bf7b2b16192c73504a3613a6ee50d3ad",
+      "md_sha256": "6808937c5970a6adffd6b1c43e74136acb262d03929f12ff1bf44f7caa0c8222"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000014",
+      "structure_frame": 14,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Br": [
+            4.559370391690639e-05,
+            6.077302524282636e-06
+          ],
+          "Li": [
+            6.303758918918812e-05,
+            1.3630857499857174e-05
+          ],
+          "Sn": [
+            4.245675832713111e-05,
+            5.623010945722245e-06
+          ]
+        },
+        "sigma": {
+          "Br": 2.4702622744920704e-19,
+          "Li": 2.0492221303113614e-19,
+          "Sn": 4.6006057583687225e-20
+        },
+        "total_sigma": 4.979544980640304e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000014"
+      },
+      "structure_sha256": "c9cce699a9cc309a2f0e428c92b526e1668e870873db6cc35d9d86698c60ff03",
+      "md_sha256": "ea5ad4d25eb721e9762f3d042c1516ca77200b3751e4b2a07af1b5b6e063e744"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000015",
+      "structure_frame": 15,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Cl": [
+            -7.636699488855136e-10,
+            4.0632707334157145e-09
+          ],
+          "Li": [
+            5.0768582123656343e-08,
+            3.257721429463343e-08
+          ],
+          "S": [
+            1.577046903196711e-09,
+            1.7232182593967112e-09
+          ]
+        },
+        "sigma": {
+          "Cl": -3.3069409061227024e-24,
+          "Li": 6.59533747068021e-22,
+          "S": 6.829129419936329e-24
+        },
+        "total_sigma": 6.630559355818347e-22
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000015"
+      },
+      "structure_sha256": "22c6ad385540ba0264770650af7bcce2c7a64368a495f262d3f03569174f6c7c",
+      "md_sha256": "1b5e3118a5e0ecfd438cb990744d94fa6ea55e79d5dad4a40bad8f7946ec6c5c"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000016",
+      "structure_frame": 16,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Br": [
+            -1.7164945826279612e-08,
+            1.4856953673646011e-08
+          ],
+          "Cl": [
+            2.894333025743865e-09,
+            1.8291815100287543e-08
+          ],
+          "Li": [
+            6.471832411553879e-06,
+            2.2015909896794077e-06
+          ],
+          "N": [
+            2.9172240127631016e-10,
+            1.962963546987032e-08
+          ]
+        },
+        "sigma": {
+          "Br": -2.1743384548152286e-23,
+          "Cl": 1.8331719955916173e-23,
+          "Li": 7.378268947179112e-20,
+          "N": 3.6953407348073247e-25
+        },
+        "total_sigma": 7.377964734127237e-20
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000016"
+      },
+      "structure_sha256": "bfc0710e66e895a5a1590ac54d461c96b0e75b99140d61357e8a06176a584960",
+      "md_sha256": "29b35820154ebdcc6aa4a35db4e81a75271616643465368d5cdad7866c0e4a89"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000017",
+      "structure_frame": 17,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Cl": [
+            -3.2560732525926542e-09,
+            5.841322760349066e-09
+          ],
+          "Li": [
+            3.4898486174445334e-09,
+            4.450526649713352e-09
+          ],
+          "S": [
+            -9.629279944485335e-10,
+            2.0546647480060616e-09
+          ],
+          "Y": [
+            9.469226586322336e-10,
+            1.5386684374915476e-09
+          ]
+        },
+        "sigma": {
+          "Cl": -1.0706292792513911e-23,
+          "Li": 2.294993889966107e-23,
+          "S": -6.332406089737289e-24,
+          "Y": 3.1135759083767448e-24
+        },
+        "total_sigma": 9.024815925786615e-24
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000017"
+      },
+      "structure_sha256": "be4c4b3c31799f6eb548c201408ef05f47f6bd9ecb14f75ab91de1d8c4bddd43",
+      "md_sha256": "eb18a50111f855aeb5edb0bcc68de0a8050e3cbe145b3bf121771920850e0a72"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000018",
+      "structure_frame": 18,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "B": [
+            -1.5780364109881655e-07,
+            3.696262688133008e-07
+          ],
+          "Li": [
+            1.591958644395315e-05,
+            2.448785932318384e-06
+          ],
+          "S": [
+            9.021043662245283e-07,
+            2.0107393744607047e-07
+          ]
+        },
+        "sigma": {
+          "B": -3.443307737788379e-22,
+          "Li": 1.7368431679763678e-19,
+          "S": 7.873640742087779e-21
+        },
+        "total_sigma": 1.8121362676594573e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000018"
+      },
+      "structure_sha256": "96ec534c26436a7038d70840a92b3882a8f32b45eef3123fe7be10cf6ed0c427",
+      "md_sha256": "317202d43fe7a274ff7b89275e44e0e2fcc9de12013fa77a59e3af25f8e15ae2"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000019",
+      "structure_frame": 19,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            9.742038799913406e-07,
+            4.590098760412779e-07
+          ],
+          "S": [
+            -1.5200549709483526e-09,
+            1.430226510248542e-09
+          ]
+        },
+        "sigma": {
+          "Li": 1.6642326938339665e-20,
+          "S": -1.2983551138697861e-23
+        },
+        "total_sigma": 1.6629343387200966e-20
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000019"
+      },
+      "structure_sha256": "9ec7d0dfa76796f12dd9dad9c74eb92bd9144fc0978e11c4b527b9ec7d38e72d",
+      "md_sha256": "5f79f9688cd3697b8812d68d21e2d9afdfae21c5f55e4e5566ddc00aaa27a773"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000020",
+      "structure_frame": 20,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Al": [
+            -2.119268559668946e-09,
+            1.6663447312154408e-09
+          ],
+          "Li": [
+            4.444361366537408e-06,
+            1.8389377502571215e-06
+          ],
+          "S": [
+            2.1592315130945797e-10,
+            2.1570524657920108e-09
+          ]
+        },
+        "sigma": {
+          "Al": -7.55590639850532e-24,
+          "Li": 3.697317302147386e-20,
+          "S": 2.0529034109383776e-24
+        },
+        "total_sigma": 3.6967670018486297e-20
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000020"
+      },
+      "structure_sha256": "5f6e8b57afe1d4a82b022cb8e020138e44c642dd7fdb613f027e458681933212",
+      "md_sha256": "2966d41282ca681ffda8979cc062046aca1e542c4927da632f79f5bc40d0b073"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000021",
+      "structure_frame": 21,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Ge": [
+            9.641120987334214e-09,
+            1.0460230282766683e-08
+          ],
+          "Li": [
+            3.362188765978772e-06,
+            1.5340201872118643e-07
+          ],
+          "S": [
+            7.60562819760687e-09,
+            6.088519099299821e-09
+          ]
+        },
+        "sigma": {
+          "Ge": 1.34771041076865e-23,
+          "Li": 3.759941864712055e-20,
+          "S": 6.379040974062858e-23
+        },
+        "total_sigma": 3.7676686160968864e-20
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000021"
+      },
+      "structure_sha256": "52c9eb179c0287e769e1a1418111ec5a23a2a3b286382481460497d8f9b790ea",
+      "md_sha256": "9c49162fe72ce028ee2e85b6bf1a8375eaa19726fab94e1c735ad91b52806d24"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000022",
+      "structure_frame": 22,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Cl": [
+            0.0001974244754384259,
+            0.00021392483712381305
+          ],
+          "Li": [
+            0.00018862476435167015,
+            0.00020373329077278768
+          ],
+          "S": [
+            0.0003722493466136336,
+            0.00021747178371263266
+          ]
+        },
+        "sigma": {
+          "Cl": 6.446336272330304e-20,
+          "Li": 1.2318013332436712e-19,
+          "S": 8.508322598140057e-19
+        },
+        "total_sigma": 1.0384757558616758e-18
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000022"
+      },
+      "structure_sha256": "5bab65901df4f8ea6c702f51cf2af56d46a77cc3991457de99bf76cf1075950e",
+      "md_sha256": "078f3b3a40242be639abca714b3de6fdaa729efe9d5e9bccbe2708d526ee071c"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000023",
+      "structure_frame": 23,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            7.907825975188035e-06,
+            8.285916523544344e-07
+          ],
+          "S": [
+            4.1534882825236615e-08,
+            2.8666981058899334e-08
+          ],
+          "Ti": [
+            8.174115402438573e-09,
+            1.189866420019206e-08
+          ]
+        },
+        "sigma": {
+          "Li": 9.213288074749271e-20,
+          "S": 3.62937463931825e-22,
+          "Ti": 1.1904422308231322e-23
+        },
+        "total_sigma": 9.250772263373277e-20
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000023"
+      },
+      "structure_sha256": "6137c536d76ad79f89feea7339c46e314bc9883dcb6740788d3e1ce9ea81a25e",
+      "md_sha256": "8b495a57098a51482e7c535c6d87f8dc0f24d50d7445f0bad41f289031896113"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000024",
+      "structure_frame": 24,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            2.4027905634766588e-06,
+            6.475279401077114e-07
+          ],
+          "Mg": [
+            6.166702056129491e-09,
+            8.498447625924585e-09
+          ],
+          "S": [
+            8.514374115297499e-09,
+            3.008747253717095e-09
+          ]
+        },
+        "sigma": {
+          "Li": 2.022158420052763e-20,
+          "Mg": 2.5949095764542423e-23,
+          "S": 7.165590530626945e-23
+        },
+        "total_sigma": 2.031918920159844e-20
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000024"
+      },
+      "structure_sha256": "efc2e4753997dd1032d433cac52505171f918045be577f4d900f3d8ef42fb2b7",
+      "md_sha256": "1bae255c69bd76322900a42a0c36d6d64e8410c6e90050c51fdc1cd416f7ea36"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000025",
+      "structure_frame": 25,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Cl": [
+            1.4944830493195501e-05,
+            1.2351180834080143e-05
+          ],
+          "Li": [
+            1.5794670443364853e-06,
+            2.1175064782842016e-06
+          ],
+          "N": [
+            1.5677347310223406e-06,
+            2.079118736797595e-06
+          ]
+        },
+        "sigma": {
+          "Cl": 3.9453212199420193e-20,
+          "Li": 2.9187707377075724e-20,
+          "N": 8.277400140950027e-21
+        },
+        "total_sigma": 7.691831971744594e-20
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000025"
+      },
+      "structure_sha256": "559a881d40ba6b888442fba129555c626bf077e2268cf50161583be9e9b77bf1",
+      "md_sha256": "205eb19025c909bfb12e795be6058a5857f9f434c767e3b8de4b0979d29bdaab"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000026",
+      "structure_frame": 26,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Al": [
+            2.536224102830098e-08,
+            9.483356916730467e-09
+          ],
+          "Li": [
+            7.019687724325214e-06,
+            4.401428677625806e-06
+          ],
+          "S": [
+            6.50916013096059e-08,
+            2.9090405135475916e-09
+          ]
+        },
+        "sigma": {
+          "Al": 7.590970823331885e-23,
+          "Li": 6.303020854284108e-20,
+          "S": 5.844614982963952e-22
+        },
+        "total_sigma": 6.36905797493708e-20
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000026"
+      },
+      "structure_sha256": "0c7835c5b52d13af201452c389539125ce1f5f4ba45af5c33690bfd5f5fc377f",
+      "md_sha256": "7159276aeb9df9871a348185769c26cbabeba924d0f644c5fd6e95195e6efd0a"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000027",
+      "structure_frame": 27,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Al": [
+            6.109643814563966e-05,
+            1.5374281108228057e-05
+          ],
+          "Cl": [
+            6.152959145448363e-05,
+            1.497112993554397e-05
+          ],
+          "Li": [
+            7.78344505876011e-05,
+            1.608822448453586e-05
+          ]
+        },
+        "sigma": {
+          "Al": 8.866469635240977e-20,
+          "Cl": 3.5717319755989526e-19,
+          "Li": 1.129553233636226e-19
+        },
+        "total_sigma": 5.587932172759276e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000027"
+      },
+      "structure_sha256": "b25996d36afbdb396b7ecbb046e564bb57130cbf9e913e125eea631b79cab803",
+      "md_sha256": "13724f588b5e9e8f67a627fb9ad3974ac844fcb3179062d0a69cbbb2b2bf6547"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000028",
+      "structure_frame": 28,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Br": [
+            2.4487424424388566e-06,
+            1.8307763804259271e-06
+          ],
+          "Li": [
+            5.307834722723935e-05,
+            5.946014974912227e-06
+          ]
+        },
+        "sigma": {
+          "Br": 1.8283981064700462e-20,
+          "Li": 3.963191386848651e-19
+        },
+        "total_sigma": 4.1460311974956557e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000028"
+      },
+      "structure_sha256": "de9707d4cdde5da2262cd5c096e8c157d00868a974185de29975b750e151e73e",
+      "md_sha256": "d3b0c98f8127deca6795388c097d35f1f242d66b93b0d77c4505c943ca822616"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000029",
+      "structure_frame": 29,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            3.0264904353156086e-05,
+            1.1324902245675486e-06
+          ],
+          "S": [
+            9.986472835013584e-06,
+            1.7436701239081689e-06
+          ]
+        },
+        "sigma": {
+          "Li": 2.914552628261247e-19,
+          "S": 9.617113045762241e-20
+        },
+        "total_sigma": 3.876263932837471e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000029"
+      },
+      "structure_sha256": "45c15ca131ffaae1267f310bcfed58afadf2355e707acbfbeaf359a83cf842d1",
+      "md_sha256": "44f67c748cfc0a1ecc968a6d16e07000b699ac68556b0253584248d1a32ceb51"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000030",
+      "structure_frame": 30,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Br": [
+            3.79622095203778e-05,
+            2.5502376835892734e-06
+          ],
+          "In": [
+            7.211106991239017e-05,
+            1.756615885737e-05
+          ],
+          "Li": [
+            8.225850773582948e-05,
+            9.056470109162997e-06
+          ]
+        },
+        "sigma": {
+          "Br": 2.0954825184761011e-19,
+          "In": 1.3268237746533016e-19,
+          "Li": 3.0270676572681995e-19
+        },
+        "total_sigma": 6.449373950397602e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000030"
+      },
+      "structure_sha256": "a5977f50a8d373ca57638551008136038b5608860b7fdd2e40c3eda4500476aa",
+      "md_sha256": "cb4823e94e8c7c09b927ebecf844b4e7e96c2af33812ec2b17ee80b7b9200ce4"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000031",
+      "structure_frame": 31,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            4.586524754909732e-05,
+            1.4256191384416053e-05
+          ],
+          "S": [
+            5.2350786344387024e-05,
+            3.64392554166155e-05
+          ]
+        },
+        "sigma": {
+          "Li": 1.2031370265862908e-19,
+          "S": 4.119796978382141e-19
+        },
+        "total_sigma": 5.322934004968431e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000031"
+      },
+      "structure_sha256": "2a439876cd64a04e9834d2cbf446d2d19e3c40689fa17ff704f621523282585e",
+      "md_sha256": "621e239e286842bdc319886ab27b8a42f21c29a4149db7866ed42855aa5f094a"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000032",
+      "structure_frame": 32,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Al": [
+            8.153924185006978e-09,
+            5.029814304231759e-09
+          ],
+          "Ge": [
+            7.044616135840131e-09,
+            5.593306650876502e-09
+          ],
+          "Li": [
+            8.973159511234279e-09,
+            3.121069006175914e-09
+          ],
+          "S": [
+            5.819063848798498e-09,
+            3.54706937936303e-09
+          ]
+        },
+        "sigma": {
+          "Al": 1.6280668638551538e-23,
+          "Ge": 1.4065750231562692e-23,
+          "Li": 5.37492255245248e-23,
+          "S": 5.809365414695823e-23
+        },
+        "total_sigma": 1.4218929854159725e-22
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000032"
+      },
+      "structure_sha256": "df393594a19fefff0335164c07be22cdd77d05e880d0d722998f2969dd1a725a",
+      "md_sha256": "3c97b239ad28f2ac07288a2aec2a9a1564760836634bba3d5d3c7e6f0798269b"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000033",
+      "structure_frame": 33,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Cl": [
+            1.3876716674870161e-05,
+            5.109622475029907e-07
+          ],
+          "In": [
+            8.841262971658405e-06,
+            2.453913618338369e-06
+          ],
+          "Li": [
+            3.7803351805009905e-05,
+            5.117862798888635e-06
+          ],
+          "Mg": [
+            1.136801576173384e-05,
+            2.1402093926533098e-06
+          ]
+        },
+        "sigma": {
+          "Cl": 1.155581807664742e-19,
+          "In": 1.0517929200819774e-20,
+          "Li": 8.994483686626371e-20,
+          "Mg": 1.3523857996194383e-20
+        },
+        "total_sigma": 2.2954480482975206e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000033"
+      },
+      "structure_sha256": "86bdccdf0a81f9b16a84345ba0679ac0e3c15f52905a7c1da8c7eadf0d62bde4",
+      "md_sha256": "179748bff80edf876fc889fee76519961140618b6fa933ba44da6b4b3c15dbf2"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000034",
+      "structure_frame": 34,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Cl": [
+            1.668512055287137e-08,
+            4.112626649147182e-09
+          ],
+          "Li": [
+            4.3250397502239614e-05,
+            1.244942888553539e-05
+          ],
+          "Sc": [
+            6.048425319033757e-09,
+            6.401709670881548e-09
+          ]
+        },
+        "sigma": {
+          "Cl": 1.6772561579825982e-22,
+          "Li": 1.086926452163732e-19,
+          "Sc": 1.5200307633829777e-23
+        },
+        "total_sigma": 1.0887557113980529e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000034"
+      },
+      "structure_sha256": "4453fb45d5e0a33b9b1ccbe390873d270a362e07666c73e1106ce0b271612301",
+      "md_sha256": "b10aed658c39ff876b7f517314e43fc850e4a382034111c14bfc188961d9a65a"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000035",
+      "structure_frame": 35,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            2.318150481724433e-06,
+            3.225469043327201e-06
+          ],
+          "S": [
+            1.0875930467920403e-08,
+            7.59361240524192e-09
+          ],
+          "Te": [
+            -7.430500288794976e-09,
+            2.228239111084077e-08
+          ]
+        },
+        "sigma": {
+          "Li": 1.0093868936031988e-20,
+          "S": 9.471362412928598e-23,
+          "Te": -3.2354455258854136e-23
+        },
+        "total_sigma": 1.0156228104902418e-20
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000035"
+      },
+      "structure_sha256": "f5e55ea210ec626333e5dd31b5457276dd77da3d9cae3c01776c31dcbb2f771d",
+      "md_sha256": "223a60323d34f61de057def3f1a02feeb944e19719c98ad6d7d94cdb76adc9b0"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000036",
+      "structure_frame": 36,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            8.085487027733362e-09,
+            5.240110367295457e-09
+          ],
+          "S": [
+            5.539436082369081e-09,
+            7.796116291974038e-09
+          ]
+        },
+        "sigma": {
+          "Li": 1.372328652087442e-22,
+          "S": 4.70097028550498e-23
+        },
+        "total_sigma": 1.84242568063794e-22
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000036"
+      },
+      "structure_sha256": "31773385f3d88081a0bc651001435756ee129ee9e73aac9db4e0934b513a6d29",
+      "md_sha256": "52f9aee76aa95f61a5587d1a419e9703edbd5ae8ed69e61ce0722390954c5893"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000037",
+      "structure_frame": 37,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            7.859162414463083e-06,
+            1.002934297855433e-06
+          ],
+          "N": [
+            3.781920479320055e-08,
+            4.641245613725626e-08
+          ],
+          "S": [
+            1.943116818496795e-08,
+            2.931963642682763e-08
+          ]
+        },
+        "sigma": {
+          "Li": 1.630834724636619e-19,
+          "N": 8.719740685709744e-23,
+          "S": 1.344037364506904e-22
+        },
+        "total_sigma": 1.6330507360696969e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000037"
+      },
+      "structure_sha256": "cb214e87ae0b5a37b98fe9b6a0644f62c5ad5b5099c4ce62d2156a41d3e81959",
+      "md_sha256": "c54e34862f5c0b87f2269d06414358592c3941d118dfa96ae67c06d50419f4fc"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000038",
+      "structure_frame": 38,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Ge": [
+            7.662434711929125e-07,
+            4.4512912748625485e-07
+          ],
+          "Li": [
+            5.459128676734618e-06,
+            3.077944974761478e-07
+          ],
+          "S": [
+            2.9411332440700388e-08,
+            1.3113156195193765e-08
+          ]
+        },
+        "sigma": {
+          "Ge": 1.0472276071736137e-21,
+          "Li": 6.714909070925441e-20,
+          "S": 2.411794197557966e-22
+        },
+        "total_sigma": 6.843749773618382e-20
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000038"
+      },
+      "structure_sha256": "eb8a35e1183de600907c7cb594d2dac03ca8f267ddfe5534e14a9bfcf236f61f",
+      "md_sha256": "6314c06784c0e8562ded1a1db233e4a283e214bde478f1688814a452e0c8c7bf"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000039",
+      "structure_frame": 39,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            4.5892962808976975e-05,
+            1.1250096155270819e-05
+          ],
+          "P": [
+            9.535611950591845e-07,
+            3.3495671031462076e-07
+          ],
+          "Se": [
+            2.4895714463395643e-06,
+            5.449439414969188e-07
+          ]
+        },
+        "sigma": {
+          "Li": 2.687623882626709e-19,
+          "P": 1.8614428622056094e-21,
+          "Se": 1.9439528465509956e-20
+        },
+        "total_sigma": 2.9006335959038647e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000039"
+      },
+      "structure_sha256": "f09836976b76f3b1370d89f2ea695137663987f281ba7106dd5239b648753136",
+      "md_sha256": "8ac8ed29e177877320f03114ef47aa1d7af3ef32bd9a84eb28a66baa26d4af3e"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000040",
+      "structure_frame": 40,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Cl": [
+            2.301511864271118e-05,
+            2.34772124735407e-06
+          ],
+          "In": [
+            1.3073803882690598e-05,
+            2.493581169052998e-06
+          ],
+          "Li": [
+            4.879240126856839e-05,
+            1.2709716097516252e-05
+          ]
+        },
+        "sigma": {
+          "Cl": 1.6602453231453193e-19,
+          "In": 1.5718451632394205e-20,
+          "Li": 1.7598726573765727e-19
+        },
+        "total_sigma": 3.577302496845834e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000040"
+      },
+      "structure_sha256": "750e42367556f3aefee0888974b35d66cf9190a796b8cb6f20460159923d994e",
+      "md_sha256": "9f0c4cfcb66dec08f18e5a4548a7696bd27f4e04aa454e82b29cb0fca4b52622"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000041",
+      "structure_frame": 41,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Al": [
+            -5.251030994947936e-09,
+            1.0134874925636037e-08
+          ],
+          "Li": [
+            3.854807771942292e-05,
+            1.6855115175923727e-05
+          ],
+          "S": [
+            1.0752176535332442e-07,
+            4.939747254387207e-08
+          ]
+        },
+        "sigma": {
+          "Al": -2.2541730823170896e-23,
+          "Li": 1.6547995860963652e-19,
+          "S": 9.231431673355845e-22
+        },
+        "total_sigma": 1.6638056004614894e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000041"
+      },
+      "structure_sha256": "596de6982f140f23d40fc38aabc1e63cb37f40e7aa86d8e4665ec04d83eb00f3",
+      "md_sha256": "75f49e3afd6ae456ed1135593be7cffae57868eb261ac9b0a0257107c6cc8f22"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000042",
+      "structure_frame": 42,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            1.3816315748822411e-09,
+            2.031598745459736e-09
+          ],
+          "S": [
+            1.488841992824246e-09,
+            8.129610566484427e-10
+          ]
+        },
+        "sigma": {
+          "Li": 2.3560078416367628e-23,
+          "S": 1.2694134506700886e-23
+        },
+        "total_sigma": 3.625421292306851e-23
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000042"
+      },
+      "structure_sha256": "1b27fc4862d249535ea003805c6c01e18ba65d074db3aa8dd8d271a8948b9c2c",
+      "md_sha256": "c408e489b7c621e6b9125a97430bbc0ee2abec1e8bd8b10eb909da3b4e6cda61"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000043",
+      "structure_frame": 43,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            3.3501629360634656e-05,
+            1.7157098589267218e-05
+          ],
+          "P": [
+            3.3707527754031394e-08,
+            6.130333742465425e-07
+          ],
+          "S": [
+            4.837063920739962e-08,
+            6.016830908055459e-07
+          ]
+        },
+        "sigma": {
+          "Li": 1.671910830504813e-19,
+          "P": 1.1214575091229542e-22,
+          "S": 4.827908201045189e-22
+        },
+        "total_sigma": 1.6778601962149812e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000043"
+      },
+      "structure_sha256": "030d470384f8f4025b7e80f90f14b73fe71a4b458fb6058d1de5d4dd41809a63",
+      "md_sha256": "d7cb85118fea23143e5a80d675947208d067478584b2fde04c12828149c08cee"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000044",
+      "structure_frame": 44,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Cl": [
+            9.07064305822049e-05,
+            1.9894255600202573e-05
+          ],
+          "Li": [
+            7.242138759175982e-05,
+            2.568169715582071e-05
+          ],
+          "Sn": [
+            9.479567936577821e-05,
+            1.405495969492975e-05
+          ]
+        },
+        "sigma": {
+          "Cl": 4.856745633150497e-19,
+          "Li": 1.163309775311509e-19,
+          "Sn": 1.0151397179807023e-19
+        },
+        "total_sigma": 7.035195126442709e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000044"
+      },
+      "structure_sha256": "b3a5ab1b8f5268f6ac32eef3496a774c012a37bed8dee5fba4d46e5495e6f806",
+      "md_sha256": "545568e3eefcf31d1fb0318dc95b7291c3b39ff6d4c5b1c0da75392a1100b204"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000045",
+      "structure_frame": 45,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Cl": [
+            -1.8437810102109393e-08,
+            2.9561752485884983e-08
+          ],
+          "In": [
+            -1.1986499222868145e-09,
+            2.1935957683321354e-09
+          ],
+          "Li": [
+            1.0354287552667505e-05,
+            5.25777387845086e-06
+          ],
+          "S": [
+            -1.3307478691243512e-08,
+            1.3272776410102693e-08
+          ]
+        },
+        "sigma": {
+          "Cl": -1.0169389943125738e-22,
+          "In": -3.3055819529341566e-24,
+          "Li": 2.855458081062522e-20,
+          "S": -3.669875631152351e-23
+        },
+        "total_sigma": 2.84128825729295e-20
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000045"
+      },
+      "structure_sha256": "f88115e44fe62622a030c4fa3705ca6bf3a786c0eea223a9a2d1b35c6b7cbc67",
+      "md_sha256": "9cfc546b2d4ac85c14826f41390a95603b270af6ae2233138ef79115bee55d60"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000046",
+      "structure_frame": 46,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            1.0141022914010048e-06,
+            2.7372806323528227e-07
+          ],
+          "O": [
+            8.39397327727103e-07,
+            4.609289386779616e-08
+          ],
+          "Si": [
+            1.350012633537614e-07,
+            5.125977934536064e-08
+          ],
+          "Sr": [
+            1.2074249904041718e-07,
+            5.1354497840410666e-08
+          ]
+        },
+        "sigma": {
+          "Li": 7.976520194258628e-21,
+          "O": 1.3204722624917899e-20,
+          "Si": 5.309327828773695e-22,
+          "Sr": 4.748559341930831e-22
+        },
+        "total_sigma": 2.2187031536246977e-20
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000046"
+      },
+      "structure_sha256": "d7534e4291ba731213236ef3010f0b6d2fe8e8a37beced6a84dcbf5d819b5c6b",
+      "md_sha256": "1cd22683fe180e3e50c86086f0edf76b72192c65846e6b24e440dc655be4facd"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000047",
+      "structure_frame": 47,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            3.1181767288103007e-08,
+            3.989819943422376e-08
+          ],
+          "S": [
+            1.78391048920171e-07,
+            1.1220067604466303e-07
+          ],
+          "Sr": [
+            3.684054665936531e-08,
+            4.442826333240622e-08
+          ]
+        },
+        "sigma": {
+          "Li": 2.005374144454274e-22,
+          "S": 1.7209133488229822e-21,
+          "Sr": 1.1846519001897635e-22
+        },
+        "total_sigma": 2.039915953287386e-21
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000047"
+      },
+      "structure_sha256": "b0d70481b74f72f8a43058cd9672ece62a2ee6614dd1b4df7cf9b3d8e77a72a2",
+      "md_sha256": "2d99041fb08e274987d335a8a3cde4e8f8d2da12f860b47dacc860d70d241be7"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000048",
+      "structure_frame": 48,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Er": [
+            -4.308319564441649e-09,
+            1.0511501217907851e-08
+          ],
+          "Li": [
+            1.1673445255694461e-05,
+            4.852470105524319e-06
+          ],
+          "S": [
+            -2.4575390778466125e-09,
+            3.1103866516027086e-09
+          ]
+        },
+        "sigma": {
+          "Er": -6.436103242852657e-24,
+          "Li": 1.569483135303532e-19,
+          "S": -2.2027579419469873e-23
+        },
+        "total_sigma": 1.5691984984769086e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000048"
+      },
+      "structure_sha256": "1e48184a373f128be989f32e9877e8254b1e5056bb44b2fd2231d2930c97456c",
+      "md_sha256": "234df1ce3bc5bdfd41600d9389ffa7f0159120481f3255ae90f5bff5f774ef09"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000049",
+      "structure_frame": 49,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Al": [
+            5.889679488971818e-05,
+            7.087926230527193e-06
+          ],
+          "Cl": [
+            5.9276519687271955e-05,
+            6.981051061883911e-06
+          ],
+          "Li": [
+            6.499362652657302e-05,
+            1.2211268702303679e-05
+          ]
+        },
+        "sigma": {
+          "Al": 8.677485014088122e-20,
+          "Cl": 3.493372515341391e-19,
+          "Li": 9.575754016014102e-20
+        },
+        "total_sigma": 5.318696418351613e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000049"
+      },
+      "structure_sha256": "2edc6c6ad742889b6b8178226c66dee54abb66e21fd400f57fa1b4ca25f8df86",
+      "md_sha256": "882ecb01e733533d6a9c4636b4bd4bc34dd9348106037e10ff9a60890ddcbee6"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000050",
+      "structure_frame": 50,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Cl": [
+            1.4014230178171972e-05,
+            1.82256667788389e-06
+          ],
+          "Er": [
+            6.9055406511410305e-06,
+            3.732087168184177e-06
+          ],
+          "Li": [
+            5.886216674756091e-05,
+            5.238526689688177e-06
+          ]
+        },
+        "sigma": {
+          "Cl": 1.1909442832379763e-19,
+          "Er": 5.334911246760276e-21,
+          "Li": 3.6379417775302377e-19
+        },
+        "total_sigma": 4.8822351732358165e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000050"
+      },
+      "structure_sha256": "2ddfaca7f2c46e69bc54ac48df0e05b10b065d7a43854b7aabb7c5789b4ca4b3",
+      "md_sha256": "0ad136f0bd77db27ba47ff5b0c62cb3ec61a58cdbb596dd041a1b7441b32247b"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000051",
+      "structure_frame": 51,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Er": [
+            -1.547961003126131e-10,
+            4.226703318827364e-10
+          ],
+          "Li": [
+            -5.152031514124999e-09,
+            1.0808677604630568e-08
+          ],
+          "O": [
+            5.200114525740335e-10,
+            8.091292682262742e-10
+          ],
+          "Sn": [
+            1.7152994815677202e-10,
+            7.377647356568234e-10
+          ]
+        },
+        "sigma": {
+          "Er": -4.946342654349902e-25,
+          "Li": -1.6462761777206687e-23,
+          "O": 9.969843517076542e-24,
+          "Sn": 1.096210947630876e-24
+        },
+        "total_sigma": -5.891341577934259e-24
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000051"
+      },
+      "structure_sha256": "f7d0ba6ffc983bf72903df88e864f32b61113c66a345fa84215dcc38a694d9f4",
+      "md_sha256": "3d994b38d05ac1428a4294533aea23ac5380d3a3f1b1d4d16117489488501da1"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000052",
+      "structure_frame": 52,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            2.311174229353959e-05,
+            4.4105562306504923e-07
+          ],
+          "P": [
+            1.6225193263782217e-06,
+            1.0365417673991358e-06
+          ],
+          "S": [
+            2.6383720852464483e-06,
+            8.048745232737409e-07
+          ]
+        },
+        "sigma": {
+          "Li": 1.5020242733164561e-19,
+          "P": 3.514899311343258e-21,
+          "S": 2.286225396451954e-20
+        },
+        "total_sigma": 1.7657958060750843e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000052"
+      },
+      "structure_sha256": "d291849f31080299bb12cf79b13e63c1742aa9f6831bc7df86e89edcdbf3ced0",
+      "md_sha256": "1738f1ccc50faf59931de06eb52dab39dab4a7b2dec79ff2c177451bbc7bcfa4"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000053",
+      "structure_frame": 53,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Br": [
+            7.946714998355972e-10,
+            1.3072362868425182e-09
+          ],
+          "Cl": [
+            -2.6741366583313864e-10,
+            2.403168077011654e-09
+          ],
+          "Li": [
+            3.5413211496341495e-09,
+            9.707938221580633e-10
+          ],
+          "O": [
+            2.6880497123275843e-09,
+            1.6146720606233778e-09
+          ]
+        },
+        "sigma": {
+          "Br": 2.5903078971895625e-24,
+          "Cl": -8.716604667051645e-25,
+          "Li": 6.925965364767331e-23,
+          "O": 1.752391119933397e-23
+        },
+        "total_sigma": 8.850221227749168e-23
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000053"
+      },
+      "structure_sha256": "425c1943aa0396acc16ae26e03e4c65a836acc07f60b4995bb02fbcb5b50b9a3",
+      "md_sha256": "e42941552cfc48b20b18bffcd4b126936bbf613cb4d07540e3556ba13171ff26"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000054",
+      "structure_frame": 54,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Al": [
+            2.8720843828884352e-09,
+            4.758462288548265e-09
+          ],
+          "Li": [
+            3.238659233470895e-06,
+            7.122484832215357e-07
+          ],
+          "S": [
+            3.0598510952591875e-09,
+            3.315416991348107e-09
+          ],
+          "Sn": [
+            -3.829293650891541e-11,
+            2.5663986184332374e-09
+          ]
+        },
+        "sigma": {
+          "Al": 7.0446130985323e-24,
+          "Li": 7.943743364130082e-21,
+          "S": 3.002065988540782e-23,
+          "Sn": -9.392444167698045e-26
+        },
+        "total_sigma": 7.980714712672345e-21
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000054"
+      },
+      "structure_sha256": "b48cf0d2f189f7ab086d2672abf9fb3055a4aeb961ad7f626be9b7c61f23289e",
+      "md_sha256": "6cefc34f28a84a611e1969aa2f68fb391ab9221921d271fbe3649c9db2157d84"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000055",
+      "structure_frame": 55,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            3.128195781412647e-05,
+            3.91560274892859e-06
+          ],
+          "P": [
+            3.333874005909468e-06,
+            8.57550639874344e-07
+          ],
+          "S": [
+            5.661572029522219e-06,
+            8.630588689789545e-07
+          ]
+        },
+        "sigma": {
+          "Li": 2.1676926502993026e-19,
+          "P": 5.775544982330299e-21,
+          "S": 4.9040041509139973e-20
+        },
+        "total_sigma": 2.715848515214005e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000055"
+      },
+      "structure_sha256": "8b901998af78be7a8927c28c298cdb60787433155a6887b29453a6a01ed06c25",
+      "md_sha256": "092f70b89993cd91edaee86b875952ac4e3a9fb3eaf387fcbf46ca3593888215"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000056",
+      "structure_frame": 56,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            2.8884072977644073e-05,
+            3.3599370314981646e-06
+          ],
+          "P": [
+            4.229653697601299e-06,
+            1.5919938565987383e-06
+          ],
+          "S": [
+            1.1415089586855829e-05,
+            2.072345835209126e-06
+          ]
+        },
+        "sigma": {
+          "Li": 1.230727918457491e-19,
+          "P": 6.007408644750241e-21,
+          "S": 9.727762048732192e-20
+        },
+        "total_sigma": 2.2635782097782126e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000056"
+      },
+      "structure_sha256": "7b9899bb78ca08f1ae73fdf376ec60afb09edca76de1e736440f7017392227c8",
+      "md_sha256": "aa1b32b74c0d22e07859be982464da9296763daf5a801fd893716cf2f197b438"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000057",
+      "structure_frame": 57,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Cl": [
+            1.1071788935685777e-05,
+            4.021118907082426e-06
+          ],
+          "Li": [
+            5.8260628594339816e-05,
+            1.116470494251321e-05
+          ]
+        },
+        "sigma": {
+          "Cl": 1.0020989880047098e-19,
+          "Li": 5.273124089886744e-19
+        },
+        "total_sigma": 6.275223077891454e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000057"
+      },
+      "structure_sha256": "ed705ce5121200c0a5dc30c94df74821b168ba63ce52829566310a91b1ad32db",
+      "md_sha256": "5ff4354dbe5f34598ac8c2d84a8e6c538bb105626e34676288e8d37546f79325"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000058",
+      "structure_frame": 58,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Be": [
+            -1.5398415285481804e-08,
+            1.5671963878990605e-08
+          ],
+          "Li": [
+            1.9713675924268437e-06,
+            3.352423040968937e-07
+          ],
+          "O": [
+            1.474082611840961e-08,
+            3.4601868364777054e-08
+          ]
+        },
+        "sigma": {
+          "Be": -8.736692527167719e-23,
+          "Li": 4.474027279753892e-20,
+          "O": 2.5090776486801e-22
+        },
+        "total_sigma": 4.490381363713525e-20
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000058"
+      },
+      "structure_sha256": "69821428ebef5214431f2ea505a16ed09092ba3dcfedfbcc117f3f7225d2752e",
+      "md_sha256": "3cb29af209eb53b456bdc9f676a14bed52a0b87058c5be75019589a09d9c4a54"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000059",
+      "structure_frame": 59,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Fe": [
+            7.921426624524291e-09,
+            1.4070189432394122e-08
+          ],
+          "Li": [
+            4.582142986430101e-06,
+            2.344020001024301e-06
+          ],
+          "O": [
+            1.9729867509959163e-08,
+            1.4188646264965687e-08
+          ]
+        },
+        "sigma": {
+          "Fe": 3.406086190382857e-23,
+          "Li": 9.851239358905562e-20,
+          "O": 3.393410427142143e-22
+        },
+        "total_sigma": 9.888579549367367e-20
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000059"
+      },
+      "structure_sha256": "25d5f8e88e66d1d0543edd8724a7854ee71591409d630cd9855f99cbaf9b2d37",
+      "md_sha256": "30002a51a5c737a1c1b1f2cb04260087e931c105e89b328f38ba1abdf4bedb4b"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000060",
+      "structure_frame": 60,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            8.31788760339141e-07,
+            6.453561820841657e-07
+          ],
+          "O": [
+            6.745323758092384e-10,
+            3.070462690391401e-09
+          ],
+          "S": [
+            -9.695867904608034e-10,
+            3.868347865283179e-09
+          ],
+          "Se": [
+            -5.284586401020808e-10,
+            1.1478028546943354e-09
+          ]
+        },
+        "sigma": {
+          "Li": 1.5249703235578644e-20,
+          "O": 1.5458279560195464e-24,
+          "S": -2.222005081199318e-24,
+          "Se": -2.4221406377709417e-24
+        },
+        "total_sigma": 1.5246604917815693e-20
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000060"
+      },
+      "structure_sha256": "b64fb391210499a8470eac620f726295658ffe5ce3b92e33b728b515bb1ecdd1",
+      "md_sha256": "fa4b9be56ef9d3020b7380adcc4e2663c8d9f835f2e27f0aa76077efffa763f1"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000061",
+      "structure_frame": 61,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            3.7404237437140393e-05,
+            6.717548442527069e-06
+          ],
+          "S": [
+            1.0746141621882856e-05,
+            2.079736568901381e-06
+          ]
+        },
+        "sigma": {
+          "Li": 3.8563110553593156e-19,
+          "S": 1.1079082900317487e-19
+        },
+        "total_sigma": 4.964219345391064e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000061"
+      },
+      "structure_sha256": "6721f213b76fdc3287eb510d25d5cbc004fed6025acf954c3b850974503cd5f2",
+      "md_sha256": "6b647e7c011e78f1240c02cbbeb5221ae8aa042d15ccd7bfad9d599512872972"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000062",
+      "structure_frame": 62,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            2.3100335738649626e-05,
+            2.4876177999418837e-06
+          ],
+          "P": [
+            1.8482453995735767e-08,
+            1.3282318480574184e-08
+          ],
+          "S": [
+            1.4818348662545447e-08,
+            1.5481565512488096e-08
+          ]
+        },
+        "sigma": {
+          "Li": 2.5714497019003637e-19,
+          "P": 2.9391471903528633e-23,
+          "S": 1.4138806842610213e-22
+        },
+        "total_sigma": 2.5731574973036604e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000062"
+      },
+      "structure_sha256": "b22f51694c6ca2137896d7d9ad6d5c5c32ab3a45fe1eca3472d6dae07cb930c1",
+      "md_sha256": "54f61d4dc3b0b833472abb4dbeafc01750240d07226f669d0153ec7d4c62ef78"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000063",
+      "structure_frame": 63,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "B": [
+            5.462917165990018e-06,
+            4.6352493041887193e-07
+          ],
+          "Li": [
+            3.290520561766776e-05,
+            3.4093689764700707e-06
+          ],
+          "S": [
+            7.459651945084968e-06,
+            3.9833249421428487e-07
+          ]
+        },
+        "sigma": {
+          "B": 1.3473126165476377e-20,
+          "Li": 2.434611252470471e-19,
+          "S": 7.359059546600832e-20
+        },
+        "total_sigma": 3.305248468785318e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000063"
+      },
+      "structure_sha256": "063e1109fd21184b7a48547a328fe83870b17460fc28301cbe185221a7d1d43f",
+      "md_sha256": "e27aca2c205a4f4545929a43df854522f4f46befbab9fcaadd56c3b9b9fe36ed"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000064",
+      "structure_frame": 64,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Al": [
+            8.97650027484784e-10,
+            6.545425117832826e-10
+          ],
+          "Li": [
+            3.024771659685091e-09,
+            1.5908128036243221e-09
+          ],
+          "S": [
+            2.3335045088368264e-09,
+            1.114368524896459e-09
+          ]
+        },
+        "sigma": {
+          "Al": 4.590981596321865e-24,
+          "Li": 1.547002795911527e-23,
+          "S": 2.3869160423293275e-23
+        },
+        "total_sigma": 4.393016997873041e-23
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000064"
+      },
+      "structure_sha256": "531a931d3fae34cafba52f359f9b800de7ceff468b40510df796883d8059e1a5",
+      "md_sha256": "0f207aaf4b10577b4f8e12be76b38e8b40e8f7723ab1370a1cfd8f80e439da2e"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000065",
+      "structure_frame": 65,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            1.321525846224605e-05,
+            6.922000907841537e-07
+          ],
+          "O": [
+            2.0757374919319565e-06,
+            5.602721045299736e-07
+          ],
+          "S": [
+            1.4519546784937016e-06,
+            5.845687434894649e-07
+          ]
+        },
+        "sigma": {
+          "Li": 1.261093413262096e-19,
+          "O": 3.565467898480292e-20,
+          "S": 5.542231312795038e-21
+        },
+        "total_sigma": 1.6730625162380753e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000065"
+      },
+      "structure_sha256": "78df376a17ab13f6b9d9d08d37d731ad26a30be4e40474b78d1232028d04c1d0",
+      "md_sha256": "70451bad8551db13de14edcb4f987fa2dcda2b16f183fbc89fbc35704a3fc5d8"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000066",
+      "structure_frame": 66,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Al": [
+            2.1995787274360844e-05,
+            5.665976707158998e-06
+          ],
+          "Cl": [
+            2.6028076148312223e-05,
+            5.253777293323571e-06
+          ],
+          "Li": [
+            4.007949007379678e-05,
+            6.176690763861756e-06
+          ]
+        },
+        "sigma": {
+          "Al": 2.4779269262975815e-20,
+          "Cl": 1.75930972389805e-19,
+          "Li": 1.3545418457729227e-19
+        },
+        "total_sigma": 3.3616442623007313e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000066"
+      },
+      "structure_sha256": "581a6465a112cb2061f45b6615e56cc6a11347ca8275d9e6e33c48534ed77013",
+      "md_sha256": "dd5e96d38f0e99dc83c7c2d8c1018f272f10ffd54685d7ebdcf69eec4c371505"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000067",
+      "structure_frame": 67,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            -6.934321557511852e-10,
+            7.790075537133042e-10
+          ],
+          "O": [
+            -6.526510928368247e-10,
+            9.774733884497723e-10
+          ],
+          "P": [
+            -2.2109641251389518e-11,
+            6.90217933594648e-10
+          ]
+        },
+        "sigma": {
+          "Li": -1.0615257682215966e-23,
+          "O": -1.3321292683228552e-23,
+          "P": -1.128202363650149e-25
+        },
+        "total_sigma": -2.4049370601809532e-23
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000067"
+      },
+      "structure_sha256": "3af9359a6932889b02d41107866fd83555341ccdd37f6658fc7b9a5644352878",
+      "md_sha256": "81e7584cc023c35f4e8e27f04f8508fd4696a51b67f2634d2922b295c4210e6a"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000068",
+      "structure_frame": 68,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Cl": [
+            2.52229691279804e-05,
+            1.3096898818832478e-06
+          ],
+          "Li": [
+            6.210214895090976e-05,
+            6.109730206510363e-06
+          ]
+        },
+        "sigma": {
+          "Cl": 2.1517340989605947e-19,
+          "Li": 5.29784224998978e-19
+        },
+        "total_sigma": 7.449576348950375e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000068"
+      },
+      "structure_sha256": "c3ebeee69baf344a2ec0309e1b71fb3aa00bb53d133e50d66556922badfc562c",
+      "md_sha256": "fa4b5c8011a010dc33fbeae2c09b44b17607820fb17a360d788cebbb61ed601e"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000069",
+      "structure_frame": 69,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Cl": [
+            1.091024063410858e-06,
+            1.094066305557539e-06
+          ],
+          "Li": [
+            3.961984204763157e-06,
+            1.7525482996186234e-06
+          ]
+        },
+        "sigma": {
+          "Cl": 1.0311294550013065e-20,
+          "Li": 3.744480759672088e-20
+        },
+        "total_sigma": 4.7756102146733945e-20
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000069"
+      },
+      "structure_sha256": "88c36b0dcd77c0d519bdc8058db47da0d468b96e84e849bad44cece9aa0a1311",
+      "md_sha256": "22ac60dfccaa5f3db51743e0e69ea7ab7c64384f8e72dba5476561472e69fdba"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000070",
+      "structure_frame": 70,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            1.8316780576077732e-05,
+            3.2167426671273386e-06
+          ],
+          "P": [
+            1.4000315221747694e-07,
+            7.569799576260711e-08
+          ],
+          "S": [
+            2.1512323987510872e-06,
+            4.4779649970101503e-07
+          ]
+        },
+        "sigma": {
+          "Li": 1.157430026494628e-19,
+          "P": 2.948914366753583e-22,
+          "S": 1.8124735126102227e-20
+        },
+        "total_sigma": 1.3416262921224036e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000070"
+      },
+      "structure_sha256": "77b43443505b2b1e8f63f28a048beb1d67a10027d520e41a3c2d3f562b4dc1e1",
+      "md_sha256": "22a85af651a32057839db1acd5e9fa3594cf728999b106b95612101b338535a8"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000071",
+      "structure_frame": 71,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            1.37352504558818e-05,
+            5.735832576296111e-07
+          ],
+          "P": [
+            1.0902416603611228e-06,
+            9.484936373750286e-07
+          ],
+          "S": [
+            1.8017283853193047e-06,
+            9.835204963266113e-07
+          ]
+        },
+        "sigma": {
+          "Li": 9.106163669039021e-20,
+          "P": 2.40935274046443e-21,
+          "S": 1.5926741310926392e-20
+        },
+        "total_sigma": 1.0939773074178104e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000071"
+      },
+      "structure_sha256": "cb47503e86130d7e0366aef004182bb13694453a3f4bcc7a070f2368eaa101c4",
+      "md_sha256": "da6736aebd0fc5c69771e262a75645803274582cbf8c6b832abad5e8d1f995cb"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000072",
+      "structure_frame": 72,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            7.214967927875192e-06,
+            2.8673573008598197e-06
+          ],
+          "O": [
+            3.879469113112555e-08,
+            4.812993099606201e-08
+          ],
+          "S": [
+            2.173690880592162e-08,
+            2.596865400339994e-08
+          ]
+        },
+        "sigma": {
+          "Li": 1.3860453976270456e-19,
+          "O": 9.315911663119297e-23,
+          "S": 1.565929123504049e-22
+        },
+        "total_sigma": 1.3885429179168616e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000072"
+      },
+      "structure_sha256": "3f1c0609c1d1cc7d93e42dd81015d9a4bc1c6f51254b031305e5209e8c90287c",
+      "md_sha256": "89d5bb0cbd785d2c33ce0f44af7c53c35a52de08ebb043129cb8e339665f0d24"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000073",
+      "structure_frame": 73,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            4.721240921562785e-06,
+            1.0403952797943237e-06
+          ],
+          "O": [
+            1.792473163799186e-08,
+            7.894864117738258e-09
+          ],
+          "S": [
+            1.0561368557978356e-08,
+            4.278320049313122e-09
+          ]
+        },
+        "sigma": {
+          "Li": 9.027914579911574e-20,
+          "O": 4.2844389002834376e-23,
+          "S": 7.573257865817999e-23
+        },
+        "total_sigma": 9.039772276677675e-20
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000073"
+      },
+      "structure_sha256": "e382ce534c48d9ace5cb055791549be37a78af492bcf4c819c1febce532546eb",
+      "md_sha256": "80602758c4508bca94ee12bfb687f29a0c4f859d899690dc991cbcf0d98c7d07"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000074",
+      "structure_frame": 74,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            -1.661341449346665e-09,
+            3.937215051522704e-09
+          ],
+          "O": [
+            -4.431062159249992e-09,
+            1.668159131789209e-09
+          ],
+          "Si": [
+            -3.257134887155835e-09,
+            2.2250263675730176e-09
+          ]
+        },
+        "sigma": {
+          "Li": -2.6237289372726035e-23,
+          "O": -8.164219954357628e-23,
+          "Si": -1.7146463298060762e-23
+        },
+        "total_sigma": -1.2502595221436308e-22
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000074"
+      },
+      "structure_sha256": "446c4c012915c0ae3fa958f12da69f196e880553666d074f32cc6ef41b44a43c",
+      "md_sha256": "68d5479accc084decd8ae76172e0362ddd5b4fdf0f5fcfbd54e0f3bc8cca80d9"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000075",
+      "structure_frame": 75,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            1.908637656270035e-05,
+            6.767425443483317e-06
+          ],
+          "P": [
+            5.377966433779754e-06,
+            4.576440484321306e-06
+          ],
+          "S": [
+            7.798933556146093e-06,
+            4.263277703540873e-06
+          ]
+        },
+        "sigma": {
+          "Li": 5.490822327603339e-20,
+          "P": 7.735742317220984e-21,
+          "S": 5.609047683947001e-20
+        },
+        "total_sigma": 1.1873444243272438e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000075"
+      },
+      "structure_sha256": "ae90558472b117ecc75c1409551b9c02a3c7f8ed367d14816327351e2ed5e5f1",
+      "md_sha256": "b74f96bba27b26930a56b4eb6e5e136de0b58116026e826727b2acbbaf22dd34"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000076",
+      "structure_frame": 76,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Ce": [
+            1.1397332919965461e-09,
+            2.790631900275366e-11
+          ],
+          "Cl": [
+            8.589103278248889e-10,
+            4.732747001854708e-09
+          ],
+          "Li": [
+            7.097939272567581e-09,
+            7.413612316397099e-09
+          ],
+          "S": [
+            2.899654210521234e-09,
+            1.2301549541092917e-09
+          ]
+        },
+        "sigma": {
+          "Ce": 2.921107324772484e-24,
+          "Cl": 2.201365238297893e-24,
+          "Li": 5.457551133800767e-23,
+          "S": 2.2295219100311987e-23
+        },
+        "total_sigma": 8.199320300139004e-23
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000076"
+      },
+      "structure_sha256": "335abe485ddb40edb4279baa619988270c61b28d5eba0be31cd0b56f8c435504",
+      "md_sha256": "135cac434070188f7f7165682bf4d56f5198bb166d7ce393eb81bb7843094430"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000077",
+      "structure_frame": 77,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            4.904104278676392e-06,
+            3.97462728093154e-07
+          ],
+          "O": [
+            6.434216616992192e-07,
+            2.152850321033493e-07
+          ],
+          "P": [
+            2.3454663621781044e-09,
+            2.020706857500514e-08
+          ]
+        },
+        "sigma": {
+          "Li": 7.050200838228631e-20,
+          "O": 1.2333212294228567e-20,
+          "P": 1.1239571301236798e-23
+        },
+        "total_sigma": 8.284646024781612e-20
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000077"
+      },
+      "structure_sha256": "80757ebe4ba9741f7ab0218d1e105f2a604372d0ff836e9d77f0f74e88439a55",
+      "md_sha256": "3c6e69c6df3765e887ba875392d822b61b3cb88928efa7d2cfc49a284770287b"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000078",
+      "structure_frame": 78,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            4.822501244701023e-06,
+            3.4740974782296076e-06
+          ],
+          "S": [
+            5.372059680753487e-07,
+            6.075366230022206e-07
+          ],
+          "Zr": [
+            1.6792458341883173e-08,
+            1.0739443018679985e-08
+          ]
+        },
+        "sigma": {
+          "Li": 3.6665103315972964e-20,
+          "S": 6.126503028822254e-21,
+          "Zr": 4.255725323111447e-23
+        },
+        "total_sigma": 4.2834163598026333e-20
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000078"
+      },
+      "structure_sha256": "848f0029583a8adaa47cc3818c2e9f06be40f98ead612c6a7d4bc31670d4ed72",
+      "md_sha256": "79e396064344e03bc75314b99fd959f2c4848b3cc1ef2deeffece05c4cce8b7e"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000079",
+      "structure_frame": 79,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Al": [
+            6.335656318834383e-05,
+            3.538016618922847e-05
+          ],
+          "Cl": [
+            5.912629135052044e-05,
+            1.992881542384687e-05
+          ],
+          "Ge": [
+            5.064771557448299e-05,
+            9.039804059076927e-06
+          ],
+          "Li": [
+            5.655750101630641e-05,
+            1.6467077219884133e-05
+          ]
+        },
+        "sigma": {
+          "Al": 5.2446614189786356e-20,
+          "Cl": 3.4261354221513534e-19,
+          "Ge": 4.192621986821473e-20,
+          "Li": 9.36366900623295e-20
+        },
+        "total_sigma": 5.306230663354659e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000079"
+      },
+      "structure_sha256": "115d7fd03fe7a2d7aa8f54781c16d62c122f3e8a1c4ceb824c1a7f7e69c59904",
+      "md_sha256": "2680b7c27b7dd7ea5b75914459d8a78786c6280104b19852038f29c284aa9657"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000080",
+      "structure_frame": 80,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Cl": [
+            7.1151044564925775e-06,
+            9.979827261672725e-07
+          ],
+          "Li": [
+            4.5746535784795455e-05,
+            4.871034947291451e-06
+          ]
+        },
+        "sigma": {
+          "Cl": 6.599369996646206e-20,
+          "Li": 4.2430623127844187e-19
+        },
+        "total_sigma": 4.902999312449039e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000080"
+      },
+      "structure_sha256": "c0398949aa424f9d8dd153deb9be51bd432b6124f35f116aee56e33ebf86a842",
+      "md_sha256": "315b343f921730bffd2a9146c6b9539d7c22cd086f9d925fb9c03181b584cc1b"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000081",
+      "structure_frame": 81,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Al": [
+            8.290920833378007e-09,
+            8.139209732997685e-09
+          ],
+          "Li": [
+            1.180237170531034e-06,
+            8.354066387691218e-07
+          ],
+          "O": [
+            1.2056989874927178e-08,
+            8.591982774108562e-09
+          ]
+        },
+        "sigma": {
+          "Al": 3.6559835341564927e-23,
+          "Li": 2.6022004965296825e-20,
+          "O": 2.1266712028784635e-22
+        },
+        "total_sigma": 2.6271231920926237e-20
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000081"
+      },
+      "structure_sha256": "f2ad9703ac9344e342852f1ca471552acdec79ce35e67a196dda7e7001125110",
+      "md_sha256": "1e867c442041ae24dff154568591ed90fea50dc9a00ed0128af23da0cb662f79"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000082",
+      "structure_frame": 82,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Cl": [
+            0.00014787481374352343,
+            1.8058803012870736e-05
+          ],
+          "Li": [
+            5.334197960251044e-05,
+            7.756628444880374e-06
+          ],
+          "O": [
+            0.00010717873659629341,
+            1.8317205764659293e-05
+          ],
+          "S": [
+            7.462340912793026e-05,
+            2.813323376093086e-05
+          ]
+        },
+        "sigma": {
+          "Cl": 2.1928633911747137e-19,
+          "Li": 7.910182357761823e-20,
+          "O": 1.1125615329017728e-18,
+          "S": 1.1066045519090857e-19
+        },
+        "total_sigma": 1.521610150787771e-18
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000082"
+      },
+      "structure_sha256": "417c05fec97e9c0345e32068a2047da3d871eed8a98099958cdba13d6278234c",
+      "md_sha256": "83fb686fbe4a8732bd4e59b1828b27c701843609642fc11315dc637d98283b66"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000083",
+      "structure_frame": 83,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            5.217457566803301e-05,
+            5.425224312952318e-06
+          ],
+          "S": [
+            6.948054719164693e-06,
+            2.3788635686363324e-06
+          ]
+        },
+        "sigma": {
+          "Li": 5.374136541046279e-19,
+          "S": 7.156703102490172e-20
+        },
+        "total_sigma": 6.089806851295297e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000083"
+      },
+      "structure_sha256": "013f3158dbd0f86c028256d619b82ec1adcd4af68342dd846e200be3d68b5030",
+      "md_sha256": "98dcb9f11f0eaeaf28c0eec19f49212a0dd2e04742032b39436adbd4be5acc52"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000084",
+      "structure_frame": 84,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            7.58660366635562e-09,
+            1.110508726436472e-09
+          ],
+          "S": [
+            1.541816586617523e-08,
+            1.9644593667468098e-08
+          ]
+        },
+        "sigma": {
+          "Li": 1.3913506070717295e-22,
+          "S": 1.4138127798193301e-22
+        },
+        "total_sigma": 2.80516338689106e-22
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000084"
+      },
+      "structure_sha256": "a3b640ee994015cd3e5898309ed897a38b55f6a6261e3ceca2db32b7c375c859",
+      "md_sha256": "b6d97dabed9911a4217da4c639a276245138f03779ff1fe96b91f83247696118"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000085",
+      "structure_frame": 85,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Al": [
+            2.6236132234925306e-10,
+            2.659819120288912e-10
+          ],
+          "Li": [
+            -2.9803028543170906e-09,
+            1.9465760459224244e-09
+          ],
+          "O": [
+            1.667060338294765e-10,
+            1.3286020040424325e-10
+          ],
+          "Si": [
+            -3.697444180185931e-10,
+            7.568854967452035e-10
+          ],
+          "Ti": [
+            -7.603631993336306e-10,
+            1.3337696449145735e-09
+          ]
+        },
+        "sigma": {
+          "Al": 5.4199068402126e-25,
+          "Li": -1.847028786260917e-23,
+          "O": 3.099458595763929e-24,
+          "Si": -7.6382459213318e-25,
+          "Ti": -3.141543630145538e-24
+        },
+        "total_sigma": -1.87342068051027e-23
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000085"
+      },
+      "structure_sha256": "7e144b1197868675e4ec6584661536b9b3aa5979dec909928c0153fac65fd87d",
+      "md_sha256": "f99b79136d73f7ec31985605d76d9001079e38ec887799048fa4ec4cac78f9f0"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000086",
+      "structure_frame": 86,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            1.9651629479633415e-09,
+            1.7359641899479533e-09
+          ],
+          "S": [
+            -1.8070084194903072e-09,
+            1.3803530389669002e-09
+          ]
+        },
+        "sigma": {
+          "Li": 3.3518830866020226e-23,
+          "S": -1.5410632906839232e-23
+        },
+        "total_sigma": 1.8108197959180994e-23
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000086"
+      },
+      "structure_sha256": "d2d5917408484ffbdb61365e969a7a1d9bec9aabe9981e315baa41cc4ebf869f",
+      "md_sha256": "0866b745525aaca44f4e76c4b4fde065d9b78c81397482a15393a162570d892e"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000087",
+      "structure_frame": 87,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            7.404199787312766e-06,
+            4.1531305030652574e-06
+          ],
+          "S": [
+            9.4246442425403e-09,
+            3.591665933604203e-09
+          ],
+          "Y": [
+            -3.1620095110871453e-10,
+            1.502130736694562e-09
+          ]
+        },
+        "sigma": {
+          "Li": 5.881628040136232e-20,
+          "S": 8.556109611538917e-23,
+          "Y": -1.0764796237933905e-24
+        },
+        "total_sigma": 5.890076501785392e-20
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000087"
+      },
+      "structure_sha256": "34c5604c5efd9b17196a93604d91f688cbe123216ca8193d7ca8ab745ca91d1f",
+      "md_sha256": "39f9d33189a4a702fc331fe07cb784ebca249f7e132600d5e4645ee08fe58d84"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000088",
+      "structure_frame": 88,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Cr": [
+            1.341047554069448e-06,
+            7.900596899167971e-07
+          ],
+          "Li": [
+            1.4128037767335318e-05,
+            1.9821776733892155e-06
+          ],
+          "O": [
+            2.457220951192249e-06,
+            6.52425304190979e-07
+          ]
+        },
+        "sigma": {
+          "Cr": 4.318197736878802e-21,
+          "Li": 1.8197016363309732e-19,
+          "O": 3.9561482805926106e-20
+        },
+        "total_sigma": 2.2584984417590223e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000088"
+      },
+      "structure_sha256": "de43f8b696f3b5466bb2b6d8177cd94a0025c3d16de63aa19ece8225034a5850",
+      "md_sha256": "86232ae7a4286dd272b0b4a1f06aecc50c85872cfe5d02dd2161d83d20ec646b"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000089",
+      "structure_frame": 89,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Ge": [
+            1.2170699431332265e-07,
+            1.3362369559520694e-07
+          ],
+          "Li": [
+            8.792096314241947e-06,
+            2.0801080843234682e-06
+          ],
+          "S": [
+            2.4116381335040277e-08,
+            9.057766827565093e-09
+          ]
+        },
+        "sigma": {
+          "Ge": 2.4646154336826556e-22,
+          "Li": 8.902173779232457e-20,
+          "S": 1.9534655663223544e-22
+        },
+        "total_sigma": 8.946354589232506e-20
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000089"
+      },
+      "structure_sha256": "821e7add194097678d5096883d61a8011dcdade2e1592091f7a5fb43176c318d",
+      "md_sha256": "32824ce8ac4cf0ef4d4cfa7a76ba8cab62fea26373c9b98fcd30cd6c8962513c"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000090",
+      "structure_frame": 90,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            5.241747662437766e-05,
+            2.186792389276989e-05
+          ],
+          "S": [
+            4.0600429060620614e-05,
+            1.034151618615084e-05
+          ]
+        },
+        "sigma": {
+          "Li": 2.3025841387508273e-19,
+          "S": 3.5669746047250947e-19
+        },
+        "total_sigma": 5.869558743475922e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000090"
+      },
+      "structure_sha256": "1c022e801e6978239549c175bf2b5f90960d117b2bd381f6d6c52e2eb1831ad4",
+      "md_sha256": "6772342a028344d143550711533cab579bdb50718b80d7b00b6605022b7aeb5c"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000091",
+      "structure_frame": 91,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "In": [
+            8.036793438155012e-05,
+            9.385379088931114e-05
+          ],
+          "Li": [
+            8.040365573367328e-05,
+            9.418099040751935e-05
+          ],
+          "S": [
+            8.069053487528034e-05,
+            9.4367206605023e-05
+          ]
+        },
+        "sigma": {
+          "In": 1.4690400450525742e-19,
+          "Li": 1.028785095264958e-18,
+          "S": 5.899747350764837e-19
+        },
+        "total_sigma": 1.765663834846699e-18
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000091"
+      },
+      "structure_sha256": "b14eeb641d3b43c7edf5350572b9df987644974087074963d68449649cd907de",
+      "md_sha256": "d05b9ca12d779af23062b37aeb39a26668055e3723acdcf1e0c3152ef6703506"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000092",
+      "structure_frame": 92,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            8.060858469825932e-07,
+            6.182458830850613e-07
+          ],
+          "Se": [
+            3.2902714010998157e-09,
+            1.7633119805320144e-09
+          ],
+          "Y": [
+            4.48875590955303e-09,
+            3.6689648529242464e-09
+          ],
+          "Zr": [
+            2.6983633444218922e-09,
+            2.3653022216702e-09
+          ]
+        },
+        "sigma": {
+          "Li": 2.4021477038938013e-21,
+          "Se": 2.941517179935068e-23,
+          "Y": 1.3376558764596925e-23,
+          "Zr": 4.020581267080736e-24
+        },
+        "total_sigma": 2.4489600157248297e-21
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000092"
+      },
+      "structure_sha256": "404a15bf94d1c4dcfab5ffdb509e80857f37c580659d076f11213fd89e4775eb",
+      "md_sha256": "bce90c86b60811e90bc45fac35504aeccce743ae5ae421951f613ecb03db037e"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000093",
+      "structure_frame": 93,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            5.5472025904754457e-05,
+            3.70446027920693e-05
+          ],
+          "S": [
+            5.4535140828426766e-05,
+            1.973599845428196e-05
+          ]
+        },
+        "sigma": {
+          "Li": 1.4909774065170236e-19,
+          "S": 4.397387413397461e-19
+        },
+        "total_sigma": 5.888364819914485e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000093"
+      },
+      "structure_sha256": "7a6618ccc9e7827bce4fd9e8bcba7ceb2756e7107a9a33ac2bea214fb6bc183e",
+      "md_sha256": "5180e9c21b9e3309d67d7c2964b09ac5f7f8971390cf09adf07c301102b91cc2"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000094",
+      "structure_frame": 94,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            1.6947165766798223e-05,
+            2.454028233711894e-06
+          ],
+          "P": [
+            -1.7498147995157986e-08,
+            2.1570944304024848e-08
+          ],
+          "S": [
+            5.050082790268825e-07,
+            2.460181369613536e-07
+          ]
+        },
+        "sigma": {
+          "Li": 1.7316591778294894e-19,
+          "P": -2.5542263853428017e-23,
+          "S": 4.423001124909768e-21
+        },
+        "total_sigma": 1.7756337664400528e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000094"
+      },
+      "structure_sha256": "469306217d86ce2e1400fe9713000733d4de2fa87620ab5e103ce0747d83dcd6",
+      "md_sha256": "34c3faddd4403112d75faac24b82642f1f55e639efb621e866ef0cbbc5d07350"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000095",
+      "structure_frame": 95,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "B": [
+            -5.094942802148716e-09,
+            4.7061606235154155e-09
+          ],
+          "Ge": [
+            -1.4998332630386387e-09,
+            6.435685490479133e-09
+          ],
+          "Li": [
+            1.2105396729523589e-08,
+            2.7794376089038537e-09
+          ],
+          "S": [
+            -6.955601525895984e-10,
+            6.682271025882617e-09
+          ]
+        },
+        "sigma": {
+          "B": -5.8066276401467686e-24,
+          "Ge": -3.418673621654319e-24,
+          "Li": 6.8981668660686e-23,
+          "S": -6.341753325604577e-24
+        },
+        "total_sigma": 5.341461407328033e-23
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000095"
+      },
+      "structure_sha256": "0944f95fca50bb1d68af7b98aeadb3f886e4502b2f409a6cd7e9bd09425b6a8e",
+      "md_sha256": "4098a6b5b75928eecb192b333ad67035dfae617e6402a06ff0a2253ceee8d776"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000096",
+      "structure_frame": 96,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            1.803811448045223e-05,
+            4.767312287893112e-06
+          ],
+          "P": [
+            4.3822067431705356e-07,
+            3.2049168177093227e-07
+          ],
+          "S": [
+            8.601350374708216e-07,
+            8.004463187268365e-07
+          ]
+        },
+        "sigma": {
+          "Li": 1.223843945244719e-19,
+          "P": 9.910749809339977e-22,
+          "S": 7.781087162905534e-21
+        },
+        "total_sigma": 1.3115655666831142e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000096"
+      },
+      "structure_sha256": "c8d2e52a7ef7e96208e5ae70ce47bf27821f9341f79f94ad43340c2bd8a59c4a",
+      "md_sha256": "44e4dd5dc76a171306d1b42d3be0fe467ebfb2a337aa08bb1136277fe33aceb2"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000097",
+      "structure_frame": 97,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Cl": [
+            7.707970056238218e-06,
+            1.4491848596473693e-06
+          ],
+          "Li": [
+            8.084734941002046e-05,
+            1.9426565500684474e-05
+          ],
+          "Zr": [
+            5.074000848747348e-06,
+            1.9659740608739447e-06
+          ]
+        },
+        "sigma": {
+          "Cl": 6.480186747796724e-20,
+          "Li": 2.2656458982015984e-19,
+          "Zr": 7.109626533415468e-21
+        },
+        "total_sigma": 2.9847608383154255e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000097"
+      },
+      "structure_sha256": "d241e3b52c19039773ea11ee402bea142802dd53271a2726ce3158e1d5332259",
+      "md_sha256": "0cfbfdfbc67432913130dcd1dea3cd84a09ee660c0b676e645d7a86192a29dcf"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000098",
+      "structure_frame": 98,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            1.7227107026480068e-05,
+            3.1850173219650874e-06
+          ],
+          "S": [
+            3.496943446147844e-07,
+            3.705079278223987e-08
+          ],
+          "Si": [
+            1.0817047187279842e-07,
+            2.3820469473034028e-08
+          ]
+        },
+        "sigma": {
+          "Li": 1.5577537111562192e-19,
+          "S": 3.1620960051893627e-21,
+          "Si": 2.445317047986678e-22
+        },
+        "total_sigma": 1.5918199882560994e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000098"
+      },
+      "structure_sha256": "cb6781eb83070339b1095e3c86137f523f2e34975b6e037991b8f4e6b00cc073",
+      "md_sha256": "1db9543f4ce7380e164b6677d80b351654fa6df4d958891b384d9dde44bbbc30"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000099",
+      "structure_frame": 99,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            1.4723380692346385e-10,
+            1.4594319806591826e-09
+          ],
+          "S": [
+            1.4162194978189923e-09,
+            1.1322389698124035e-09
+          ],
+          "Se": [
+            -1.6907107686933584e-09,
+            2.4940756296609435e-09
+          ]
+        },
+        "sigma": {
+          "Li": 2.4104035695569827e-24,
+          "S": 8.694488898684821e-24,
+          "Se": -3.459884109755912e-24
+        },
+        "total_sigma": 7.645008358485893e-24
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000099"
+      },
+      "structure_sha256": "2314803bd636eef1f8dc44db063e2898b4f154759076fa2af812c4e7198d7546",
+      "md_sha256": "3126fe5927158addb07f3d223de520683ad8e5e4ea44f518d7f4ddbf42106d42"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000100",
+      "structure_frame": 100,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Al": [
+            9.926033158285322e-11,
+            8.835954831841184e-11
+          ],
+          "La": [
+            9.113908732263461e-10,
+            3.7299307039587784e-09
+          ],
+          "Li": [
+            4.541408620487913e-09,
+            1.8719984178350257e-09
+          ],
+          "S": [
+            -6.373784531297172e-10,
+            5.612574068090823e-10
+          ]
+        },
+        "sigma": {
+          "Al": 2.5764252461986497e-25,
+          "La": 2.3656282600420207e-24,
+          "Li": 2.357558077138334e-23,
+          "S": -6.61757990061005e-24
+        },
+        "total_sigma": 1.9581271655435174e-23
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000100"
+      },
+      "structure_sha256": "35402fd6b207e62db6dae1bbde881ffc35c1332b52091c0a4bd6a3e4fd179d2b",
+      "md_sha256": "dd86eef0a381646289bb7201d541b1bdc68ddeaa712124cd217adc25eb59acc1"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000101",
+      "structure_frame": 101,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            3.109652631039122e-05,
+            6.863590767524108e-06
+          ],
+          "P": [
+            8.108527930729817e-06,
+            4.584039017398791e-06
+          ],
+          "S": [
+            1.3812083867750068e-05,
+            4.129186036341306e-06
+          ]
+        },
+        "sigma": {
+          "Li": 2.059384715006456e-19,
+          "P": 7.671310897774235e-21,
+          "S": 1.306732743610418e-19
+        },
+        "total_sigma": 3.4428305675946165e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000101"
+      },
+      "structure_sha256": "3442cef410eb3617e0ed82b553e1aa7e8626d4a185e560ffe717776da818aaff",
+      "md_sha256": "88c6833f844b97021a9a7b7c6f879e5415fe58e519037941fcbd97e42d073ce9"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000102",
+      "structure_frame": 102,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Cl": [
+            2.4248003810854412e-05,
+            1.0934987732852166e-05
+          ],
+          "Li": [
+            4.3343392855433116e-05,
+            6.155471038892972e-06
+          ],
+          "O": [
+            2.452148671985598e-05,
+            1.0856553762296759e-05
+          ]
+        },
+        "sigma": {
+          "Cl": 7.163734542252283e-20,
+          "Li": 1.2805200914637107e-19,
+          "O": 2.897812501394903e-19
+        },
+        "total_sigma": 4.894706047083842e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000102"
+      },
+      "structure_sha256": "43f698633c8762aaa1c7b6d77e334dea0740cb609ac217441eb777343bef4c7d",
+      "md_sha256": "a6fb076c6653c38abb198d61454bacbb3498837e3aae8b6785a007aad8bd1de1"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000103",
+      "structure_frame": 103,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            2.9446122362639273e-05,
+            5.92606416961051e-06
+          ],
+          "P": [
+            1.183383620946425e-05,
+            3.5500810643913043e-06
+          ],
+          "S": [
+            1.437064023416334e-05,
+            3.6235557239628515e-06
+          ]
+        },
+        "sigma": {
+          "Li": 8.872906875506071e-20,
+          "P": 1.7829262096626833e-20,
+          "S": 1.0825648872269996e-19
+        },
+        "total_sigma": 2.148148195743875e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000103"
+      },
+      "structure_sha256": "7bcf1166342a0017ca199583a52cd491362bfff0e3d6386f2ede777a9d810c70",
+      "md_sha256": "9b800fff10c36eb80313a7171dac0e99ea104b4e5750f40af71a9dd3c47d3a07"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000104",
+      "structure_frame": 104,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            4.304685983179422e-06,
+            1.212281705190154e-06
+          ],
+          "P": [
+            7.830200451613014e-08,
+            7.765147749083445e-08
+          ],
+          "S": [
+            4.5369260260970604e-08,
+            3.588747310574572e-08
+          ],
+          "Sn": [
+            3.1518967050393577e-07,
+            3.491213100912499e-07
+          ]
+        },
+        "sigma": {
+          "Li": 2.1435761050404758e-20,
+          "P": 1.2997177689105013e-22,
+          "S": 4.518446296839926e-22,
+          "Sn": 5.23176408908692e-22
+        },
+        "total_sigma": 2.2540753865888496e-20
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000104"
+      },
+      "structure_sha256": "8bfdb831a6c1b8d360d7fe64cc3886bcc9314d7d0c28552560869744884f4419",
+      "md_sha256": "038db99c21eda3385a6f0549a04d51dd8fc1f166b5dad3c3db1deaf365282f1e"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000105",
+      "structure_frame": 105,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            6.783596983332379e-05,
+            9.70827865106097e-06
+          ],
+          "S": [
+            6.590250437344009e-05,
+            1.7030081122587073e-05
+          ]
+        },
+        "sigma": {
+          "Li": 1.3486392599478555e-19,
+          "S": 4.804067588321964e-19
+        },
+        "total_sigma": 6.15270684826982e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000105"
+      },
+      "structure_sha256": "cc116b5b1800ea03872f3ee8a739190bcf78a13e64f4316696e35fb311097454",
+      "md_sha256": "5a1364421e50dcc8749ff1b9ae605305de8759647e299f802ea09243671b7ce4"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000106",
+      "structure_frame": 106,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            1.5812263888370012e-09,
+            2.5405890226942422e-09
+          ],
+          "S": [
+            2.198108014256614e-09,
+            5.531050727417615e-10
+          ],
+          "Zr": [
+            2.844745600544487e-09,
+            4.745799742398211e-10
+          ]
+        },
+        "sigma": {
+          "Li": 1.3311306726284922e-23,
+          "S": 2.158849943023955e-23,
+          "Zr": 7.982681778824604e-24
+        },
+        "total_sigma": 4.288248793534908e-23
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000106"
+      },
+      "structure_sha256": "d6c428710bdc49989ee031e321c009fea8b58d4d843fa6884c2d54f350133d8c",
+      "md_sha256": "05e436b15d2a4af3bb038b0f61ecc33ada73b41ee8d0f7e250936dac88748eea"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000107",
+      "structure_frame": 107,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            1.6759754976766183e-05,
+            8.539900311190233e-06
+          ],
+          "P": [
+            2.177399626622513e-08,
+            3.219462916466198e-08
+          ],
+          "S": [
+            2.2101096066614467e-08,
+            3.162247709948388e-08
+          ]
+        },
+        "sigma": {
+          "Li": 7.835204979062591e-20,
+          "P": 6.786245749444547e-23,
+          "S": 2.0664576323930373e-22
+        },
+        "total_sigma": 7.862655801135966e-20
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000107"
+      },
+      "structure_sha256": "d0a4dcb185180aa923f416044a8e25b941e9ed4b57de2f9bfa46db236a155df7",
+      "md_sha256": "e8ba088da311897f340eb18395c41cf0dc9175d4c71123cb0f70c07ef5972cfe"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000108",
+      "structure_frame": 108,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            2.4854205916544425e-05,
+            9.793664977580894e-07
+          ],
+          "P": [
+            2.3989094948678313e-09,
+            9.76329057724641e-09
+          ],
+          "S": [
+            2.5586610100344145e-09,
+            9.249987629268015e-09
+          ]
+        },
+        "sigma": {
+          "Li": 2.7740903074973025e-19,
+          "P": 3.825044800765364e-24,
+          "S": 2.447860500187584e-23
+        },
+        "total_sigma": 2.7743733439953287e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000108"
+      },
+      "structure_sha256": "bfe878875e74c235a4d819cf850663be825e4ba4826933abca4759fed445b564",
+      "md_sha256": "0b008cd61bca64d0e496a2756b14f9bab176709a1fcf5867f36bd98f6d2f2519"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000109",
+      "structure_frame": 109,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            7.359705125172569e-08,
+            5.020344254619506e-08
+          ],
+          "S": [
+            1.2376396433201693e-09,
+            4.242971959375372e-09
+          ],
+          "Sn": [
+            2.6883022580797346e-09,
+            5.579401645508651e-09
+          ]
+        },
+        "sigma": {
+          "Li": 5.875680941353822e-22,
+          "S": 9.880797587457346e-24,
+          "Sn": 1.0731140768379062e-23
+        },
+        "total_sigma": 6.081800324912186e-22
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000109"
+      },
+      "structure_sha256": "2b00aec46fbefb4f9f47eb89fc2aef7b9d337a9a3103d8c5205fc60919f53321",
+      "md_sha256": "7be5cb10b3861230ddf1c4dd2205592fbc972e4ec750365701d5e2938f2a5b33"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000110",
+      "structure_frame": 110,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            4.603187885445778e-05,
+            3.788235206678578e-06
+          ],
+          "P": [
+            4.037268419906293e-06,
+            1.0620101673602657e-06
+          ],
+          "S": [
+            5.501427786463758e-06,
+            1.2490730267504392e-06
+          ]
+        },
+        "sigma": {
+          "Li": 2.634190129228311e-19,
+          "P": 1.1551703825068217e-20,
+          "S": 4.72231651164564e-20
+        },
+        "total_sigma": 3.221938818643557e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000110"
+      },
+      "structure_sha256": "560643075643301f22de9807d9bc4df5d3cb762923a97345e6a33a8da6acb22b",
+      "md_sha256": "551ea7d6707aaeac6f66fd6a1bda0286cc6169722069598976e265864037a5b6"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000111",
+      "structure_frame": 111,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            1.974411813706305e-05,
+            2.5223818863541233e-07
+          ],
+          "S": [
+            1.8971298869398356e-06,
+            2.5785838661613287e-06
+          ]
+        },
+        "sigma": {
+          "Li": 2.900586286860444e-19,
+          "S": 1.672231364171528e-20
+        },
+        "total_sigma": 3.067809423277597e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000111"
+      },
+      "structure_sha256": "e90bf9e5d040149998726fe94d959a6f3806a0c7730289bb2bc4440f2230c5af",
+      "md_sha256": "b4ac775882097a6455be1f8883f31bd0fc96e127e6c1122c1de006a1106900a5"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000112",
+      "structure_frame": 112,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Cl": [
+            2.2096679408295245e-05,
+            3.1827869008832823e-06
+          ],
+          "Li": [
+            4.959000172547319e-05,
+            7.526470951085188e-06
+          ],
+          "O": [
+            2.2178885802583936e-05,
+            3.1597171429171784e-06
+          ]
+        },
+        "sigma": {
+          "Cl": 7.480116989892019e-20,
+          "Li": 1.6787093100343096e-19,
+          "O": 3.003178123614406e-19
+        },
+        "total_sigma": 5.429899132637917e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000112"
+      },
+      "structure_sha256": "16cc2f25368dfc87013ce975fe29ef7aa4e1774208d3b0dee3dbc2a28a605760",
+      "md_sha256": "05898cdb596a2bed886502fa1d57c9f2473f200531d7bff491316729c3aab72b"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000113",
+      "structure_frame": 113,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Cl": [
+            2.9047935898611483e-05,
+            4.5150319282994335e-06
+          ],
+          "Li": [
+            5.502216080320148e-05,
+            5.487942883335263e-06
+          ]
+        },
+        "sigma": {
+          "Cl": 2.435431871100382e-19,
+          "Li": 4.613158212158286e-19
+        },
+        "total_sigma": 7.048590083258668e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000113"
+      },
+      "structure_sha256": "2b0c03e5eec6dbfb1f2afad5e19aed1593f4b9aabb1d4720fa45abb2533779b3",
+      "md_sha256": "c5e09b174849472439f91bb8edf33e9f987426a3f6aa6d5c965f0c3aae44cb8b"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000114",
+      "structure_frame": 114,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            8.096344861494557e-06,
+            6.793126161172877e-06
+          ],
+          "O": [
+            2.6741781578526162e-08,
+            3.703876911371156e-08
+          ],
+          "S": [
+            2.2290139542288172e-08,
+            2.675244138779663e-08
+          ]
+        },
+        "sigma": {
+          "Li": 1.5440312080561043e-19,
+          "O": 6.374812650433811e-23,
+          "S": 1.5940837350367548e-22
+        },
+        "total_sigma": 1.5462627730561844e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000114"
+      },
+      "structure_sha256": "ed09e6e39ccfe3f2e44ef26b0c476e0c5e4e4db395f543aad1f8389a57758dca",
+      "md_sha256": "5592b9e7ffcd1c2d45bd63e7bc37cec6053f1d668970fc90efbd9f393f599164"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000115",
+      "structure_frame": 115,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Al": [
+            -8.00430697269348e-10,
+            4.609796161662799e-09
+          ],
+          "Li": [
+            2.308654832806314e-06,
+            3.694550356432927e-07
+          ],
+          "S": [
+            2.3996258320633617e-09,
+            4.685185722368925e-09
+          ]
+        },
+        "sigma": {
+          "Al": -1.721158417825828e-24,
+          "Li": 2.4821391239082812e-20,
+          "S": 2.0639569244797998e-23
+        },
+        "total_sigma": 2.4840309649909784e-20
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000115"
+      },
+      "structure_sha256": "ccb7f2f734b9c4bd9c79fcc8016e3612b13a4f41c9b5729e157c2d02e1736d4d",
+      "md_sha256": "0726ebc9592a61148d51348659e8003a447d22c3ba8cbe48fe1fb9e735213700"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000116",
+      "structure_frame": 116,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Cl": [
+            1.840279194293418e-05,
+            9.264742245586632e-06
+          ],
+          "Li": [
+            6.667856756846658e-05,
+            1.7819377188711058e-05
+          ],
+          "S": [
+            1.8664375098187973e-05,
+            7.5295971845738375e-06
+          ]
+        },
+        "sigma": {
+          "Cl": 5.597934422643008e-20,
+          "Li": 6.0848742375859235e-19,
+          "S": 1.135501049658757e-19
+        },
+        "total_sigma": 7.780168729508981e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000116"
+      },
+      "structure_sha256": "4e9fa5fdda973128fba39d2be619548458e8308ca9aac39e7fdb14f563cf5c22",
+      "md_sha256": "901b94c104390ca4ee9c0d826ef44d16b49a0c0f9976363d285f8f57bafb86ea"
+    },
+    {
+      "structure_id": "iter_00_se-mattergen-260212-clean-200-lzsel_0_000117",
+      "structure_frame": 117,
+      "analysis": {
+        "temp": 700,
+        "diff": {
+          "Li": [
+            3.591878471749921e-05,
+            8.962790518416257e-06
+          ],
+          "P": [
+            6.214967845550973e-06,
+            2.2245040044730935e-06
+          ],
+          "S": [
+            8.13336354958946e-06,
+            2.0356545211375378e-06
+          ]
+        },
+        "sigma": {
+          "Li": 9.60093657596802e-20,
+          "P": 1.6612341585639786e-20,
+          "S": 6.522039222907367e-20
+        },
+        "total_sigma": 1.7784209957439367e-19
+      },
+      "nonfinite_values": [],
+      "source": {
+        "workflow": "se-mattergen-260212-clean-200-lzsel",
+        "internal_iteration": 0,
+        "task": "ion_md_000117"
+      },
+      "structure_sha256": "c9a4e5a7d1714b5a3a1f358f01fbc54707f758a5553701fb697eff065a7d9840",
+      "md_sha256": "e6fd7a34f04489f0aa2e60a08f47a45cb789b978c4b703b97c04e258b36adbef"
+    }
+  ]
+}
